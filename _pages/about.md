@@ -35,6 +35,9 @@ _**每年招收2名硕士生、本科实习生，欢迎对人工智能充满兴�
 
 # Selected Publications
 ___
+[DiffMatch: Sparse Anchor-Guided Diffusion Semantics for Robust Two-View Correspondence Learning] in **AAAAI 2027**.   
+Xiaojie Li, Xin Jiang, _**Xu Cheng (corresponding)**_, Zechao Li
+
 [EGH-Net: Energy-Guided Hypergraph for Two-View Correspondence Learning](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=11690510) in **IEEE Transactions on Multimedia**.   
 Xiaojie Li, _**Xu Cheng (corresponding)**_, Jingtao Wang, Xin Jiang, Zechao Li
 
